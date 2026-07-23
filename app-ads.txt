@@ -1,3 +1,1 @@
-# Reemplaza este contenido con la línea exacta proporcionada por AdMob.
-# Formato de ejemplo:
-# google.com, pub-1234567890123456, DIRECT, f08c47fec0942fa0
+google.com, pub-1359203876494200, DIRECT, f08c47fec0942fa0
